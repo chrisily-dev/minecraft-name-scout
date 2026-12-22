@@ -5167,326 +5167,6 @@
   "deletion_pinged": {},
   "items": [
     {
-      "first_checked_at": "2026-12-20T14:48:33.349329+00:00",
-      "name": "Survival",
-      "retry_after": "2026-12-21T14:48:33.349329+00:00",
-      "score": 58.128,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:48:46.467331+00:00",
-      "name": "Verdict",
-      "retry_after": "2026-12-21T14:48:46.467331+00:00",
-      "score": 58.112,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:49:13.066444+00:00",
-      "name": "Runaway",
-      "retry_after": "2026-12-21T14:49:13.066444+00:00",
-      "score": 58.04,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:49:26.174892+00:00",
-      "name": "Tunnels",
-      "retry_after": "2026-12-21T14:49:26.174892+00:00",
-      "score": 58.04,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:49:39.401881+00:00",
-      "name": "Unbound",
-      "retry_after": "2026-12-21T14:49:39.401881+00:00",
-      "score": 58.04,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:49:52.538650+00:00",
-      "name": "Wardens",
-      "retry_after": "2026-12-21T14:49:52.538650+00:00",
-      "score": 58.04,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:50:05.617383+00:00",
-      "name": "Badlands",
-      "retry_after": "2026-12-21T14:50:05.617383+00:00",
-      "score": 57.24,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:50:18.700480+00:00",
-      "name": "Breakout",
-      "retry_after": "2026-12-21T14:50:18.700480+00:00",
-      "score": 57.24,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:50:31.813978+00:00",
-      "name": "Daybreak",
-      "retry_after": "2026-12-21T14:50:31.813978+00:00",
-      "score": 57.24,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:50:44.920444+00:00",
-      "name": "Defiance",
-      "retry_after": "2026-12-21T14:50:44.920444+00:00",
-      "score": 57.24,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:50:58.017591+00:00",
-      "name": "Frontier",
-      "retry_after": "2026-12-21T14:50:58.017591+00:00",
-      "score": 57.24,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:51:11.117339+00:00",
-      "name": "Fugitive",
-      "retry_after": "2026-12-21T14:51:11.117339+00:00",
-      "score": 57.24,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:51:24.289054+00:00",
-      "name": "Lockdown",
-      "retry_after": "2026-12-21T14:51:24.289054+00:00",
-      "score": 57.24,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:51:50.697354+00:00",
-      "name": "Cellblock",
-      "retry_after": "2026-12-21T14:51:50.697354+00:00",
-      "score": 56.64,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:52:03.799477+00:00",
-      "name": "Sanctuary",
-      "retry_after": "2026-12-21T14:52:03.799477+00:00",
-      "score": 56.64,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:52:16.912041+00:00",
-      "name": "Unchained",
-      "retry_after": "2026-12-21T14:52:16.912041+00:00",
-      "score": 56.64,
-      "source": "curated prison and escape word",
-      "style": "PrisonEscape word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:52:30.318929+00:00",
-      "name": "Snow",
-      "retry_after": "2026-12-21T14:52:30.318929+00:00",
-      "score": 12.976,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:52:43.415458+00:00",
-      "name": "Hero",
-      "retry_after": "2026-12-21T14:52:43.415458+00:00",
-      "score": 12.928,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:52:56.577530+00:00",
-      "name": "Wave",
-      "retry_after": "2026-12-21T14:52:56.577530+00:00",
-      "score": 12.928,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:53:09.713916+00:00",
-      "name": "Rain",
-      "retry_after": "2026-12-21T14:53:09.713916+00:00",
-      "score": 12.856,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T14:53:22.842356+00:00",
-      "name": "Union",
-      "retry_after": "2026-12-21T14:53:22.842356+00:00",
-      "score": 11.468,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:52:31.494968+00:00",
-      "name": "Unity",
-      "retry_after": "2026-12-21T18:52:31.494968+00:00",
-      "score": 11.468,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:52:44.566602+00:00",
-      "name": "Sail",
-      "retry_after": "2026-12-21T18:52:44.566602+00:00",
-      "score": 11.464,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:52:57.626718+00:00",
-      "name": "Nation",
-      "retry_after": "2026-12-21T18:52:57.626718+00:00",
-      "score": 11.448,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:53:10.686846+00:00",
-      "name": "Apex",
-      "retry_after": "2026-12-21T18:53:10.686846+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:53:23.762874+00:00",
-      "name": "Cove",
-      "retry_after": "2026-12-21T18:53:23.762874+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:53:36.837997+00:00",
-      "name": "Dash",
-      "retry_after": "2026-12-21T18:53:36.837997+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:53:49.924300+00:00",
-      "name": "Dusk",
-      "retry_after": "2026-12-21T18:53:49.924300+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:54:03.023127+00:00",
-      "name": "Flux",
-      "retry_after": "2026-12-21T18:54:03.023127+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:54:16.111421+00:00",
-      "name": "Gale",
-      "retry_after": "2026-12-21T18:54:16.111421+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:54:29.195415+00:00",
-      "name": "Hawk",
-      "retry_after": "2026-12-21T18:54:29.195415+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:54:42.265468+00:00",
-      "name": "Leap",
-      "retry_after": "2026-12-21T18:54:42.265468+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:54:55.364460+00:00",
-      "name": "Lynx",
-      "retry_after": "2026-12-21T18:54:55.364460+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:55:08.462801+00:00",
-      "name": "Mesa",
-      "retry_after": "2026-12-21T18:55:08.462801+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:55:21.579767+00:00",
-      "name": "Mist",
-      "retry_after": "2026-12-21T18:55:21.579767+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:55:34.673411+00:00",
-      "name": "Nova",
-      "retry_after": "2026-12-21T18:55:34.673411+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:55:47.746894+00:00",
-      "name": "Onyx",
-      "retry_after": "2026-12-21T18:55:47.746894+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:56:00.811763+00:00",
-      "name": "Reef",
-      "retry_after": "2026-12-21T18:56:00.811763+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:56:13.873508+00:00",
-      "name": "Roam",
-      "retry_after": "2026-12-21T18:56:13.873508+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
-      "first_checked_at": "2026-12-20T18:56:27.027284+00:00",
-      "name": "Rune",
-      "retry_after": "2026-12-21T18:56:27.027284+00:00",
-      "score": 11.44,
-      "source": "curated wishlist-style word",
-      "style": "Brand word"
-    },
-    {
       "first_checked_at": "2026-12-20T18:56:40.112548+00:00",
       "name": "Saga",
       "retry_after": "2026-12-21T18:56:40.112548+00:00",
@@ -7173,22 +6853,326 @@
       "score": 10.44,
       "source": "curated wishlist-style word",
       "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:15:46.025987+00:00",
+      "name": "Solace",
+      "retry_after": "2026-12-23T04:15:46.025987+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:15:59.095264+00:00",
+      "name": "Sprint",
+      "retry_after": "2026-12-23T04:15:59.095264+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:16:25.689482+00:00",
+      "name": "Vortex",
+      "retry_after": "2026-12-23T04:16:25.689482+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:16:38.790344+00:00",
+      "name": "Voyage",
+      "retry_after": "2026-12-23T04:16:38.790344+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:16:51.878863+00:00",
+      "name": "Wander",
+      "retry_after": "2026-12-23T04:16:51.878863+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:17:04.964140+00:00",
+      "name": "Willow",
+      "retry_after": "2026-12-23T04:17:04.964140+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:17:18.049901+00:00",
+      "name": "Wraith",
+      "retry_after": "2026-12-23T04:17:18.049901+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:17:31.129901+00:00",
+      "name": "Zenith",
+      "retry_after": "2026-12-23T04:17:31.129901+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:17:44.206287+00:00",
+      "name": "Zombie",
+      "retry_after": "2026-12-23T04:17:44.206287+00:00",
+      "score": 10.44,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:17:57.269827+00:00",
+      "name": "Journey",
+      "retry_after": "2026-12-23T04:17:57.269827+00:00",
+      "score": 9.6,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:18:10.352585+00:00",
+      "name": "Kingdom",
+      "retry_after": "2026-12-23T04:18:10.352585+00:00",
+      "score": 9.528,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:18:23.418500+00:00",
+      "name": "Victory",
+      "retry_after": "2026-12-23T04:18:23.418500+00:00",
+      "score": 9.408,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:18:36.522164+00:00",
+      "name": "Village",
+      "retry_after": "2026-12-23T04:18:36.522164+00:00",
+      "score": 9.192,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:18:49.671569+00:00",
+      "name": "Venture",
+      "retry_after": "2026-12-23T04:18:49.671569+00:00",
+      "score": 8.664,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:19:02.738845+00:00",
+      "name": "Territory",
+      "retry_after": "2026-12-23T04:19:02.738845+00:00",
+      "score": 8.08,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:19:15.824534+00:00",
+      "name": "Bastion",
+      "retry_after": "2026-12-23T04:19:15.824534+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:19:28.897573+00:00",
+      "name": "Bedrock",
+      "retry_after": "2026-12-23T04:19:28.897573+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:19:41.965132+00:00",
+      "name": "Boulder",
+      "retry_after": "2026-12-23T04:19:41.965132+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:19:55.027392+00:00",
+      "name": "Citadel",
+      "retry_after": "2026-12-23T04:19:55.027392+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:20:08.194627+00:00",
+      "name": "Compass",
+      "retry_after": "2026-12-23T04:20:08.194627+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:20:34.514147+00:00",
+      "name": "Stellar",
+      "retry_after": "2026-12-23T04:20:34.514147+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:20:47.590117+00:00",
+      "name": "Tempest",
+      "retry_after": "2026-12-23T04:20:47.590117+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:21:00.686040+00:00",
+      "name": "Triumph",
+      "retry_after": "2026-12-23T04:21:00.686040+00:00",
+      "score": 8.04,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:21:13.762539+00:00",
+      "name": "Midnight",
+      "retry_after": "2026-12-23T04:21:13.762539+00:00",
+      "score": 7.984,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:21:27.042798+00:00",
+      "name": "District",
+      "retry_after": "2026-12-23T04:21:27.042798+00:00",
+      "score": 7.864,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:21:40.129806+00:00",
+      "name": "Adventure",
+      "retry_after": "2026-12-23T04:21:40.129806+00:00",
+      "score": 7.744,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:21:53.216568+00:00",
+      "name": "Discovery",
+      "retry_after": "2026-12-23T04:21:53.216568+00:00",
+      "score": 7.72,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:22:06.301972+00:00",
+      "name": "Fortress",
+      "retry_after": "2026-12-23T04:22:06.301972+00:00",
+      "score": 7.24,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:22:19.390318+00:00",
+      "name": "Obsidian",
+      "retry_after": "2026-12-23T04:22:19.390318+00:00",
+      "score": 7.24,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:22:32.469089+00:00",
+      "name": "Twilight",
+      "retry_after": "2026-12-23T04:22:32.469089+00:00",
+      "score": 7.24,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:22:45.539788+00:00",
+      "name": "Sovereign",
+      "retry_after": "2026-12-23T04:22:45.539788+00:00",
+      "score": 6.64,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:22:58.642448+00:00",
+      "name": "Stronghold",
+      "retry_after": "2026-12-23T04:22:58.642448+00:00",
+      "score": 6.24,
+      "source": "curated wishlist-style word",
+      "style": "Brand word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:23:11.754613+00:00",
+      "name": "Iron",
+      "retry_after": "2026-12-23T04:23:11.754613+00:00",
+      "score": 62.784,
+      "source": "curated prison and escape word",
+      "style": "PrisonEscape word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:23:24.842815+00:00",
+      "name": "Rise",
+      "retry_after": "2026-12-23T04:23:24.842815+00:00",
+      "score": 62.616,
+      "source": "curated prison and escape word",
+      "style": "PrisonEscape word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:23:37.933433+00:00",
+      "name": "Steel",
+      "retry_after": "2026-12-23T04:23:37.933433+00:00",
+      "score": 62.356,
+      "source": "curated prison and escape word",
+      "style": "PrisonEscape word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:23:51.056250+00:00",
+      "name": "Rescue",
+      "retry_after": "2026-12-23T04:23:51.056250+00:00",
+      "score": 61.592,
+      "source": "curated prison and escape word",
+      "style": "PrisonEscape word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:24:04.175727+00:00",
+      "name": "Flight",
+      "retry_after": "2026-12-23T04:24:04.175727+00:00",
+      "score": 61.496,
+      "source": "curated prison and escape word",
+      "style": "PrisonEscape word"
+    },
+    {
+      "first_checked_at": "2026-12-22T04:24:17.276396+00:00",
+      "name": "Lockup",
+      "retry_after": "2026-12-23T04:24:17.276396+00:00",
+      "score": 60.44,
+      "source": "curated prison and escape word",
+      "style": "PrisonEscape word"
     }
   ],
   "version": 1,
   "watch_checks": {
-    "dungeon": "2026-12-21T23:30:37.884611+00:00",
-    "dungeons": "2026-12-21T23:30:51.280844+00:00",
-    "dunheon": "2026-12-21T23:31:04.668443+00:00",
-    "harbor": "2026-12-21T23:30:11.121853+00:00",
-    "harbour": "2026-12-21T23:30:24.491710+00:00",
+    "dungeon": "2026-12-22T04:14:12.913653+00:00",
+    "dungeons": "2026-12-22T04:14:26.153897+00:00",
+    "dunheon": "2026-12-22T04:14:39.379610+00:00",
+    "harbor": "2026-12-22T04:13:46.418712+00:00",
+    "harbour": "2026-12-22T04:13:59.678999+00:00",
     "horizon": "2026-10-12T15:02:54.413285+00:00",
-    "prison": "2026-12-21T23:31:17.970509+00:00",
-    "prisonescape": "2026-12-21T23:31:58.781558+00:00",
-    "prisonrp": "2026-12-21T23:31:31.726728+00:00",
+    "prison": "2026-12-22T04:14:52.643686+00:00",
+    "prisonescape": "2026-12-22T04:15:32.760730+00:00",
+    "prisonrp": "2026-12-22T04:15:06.222205+00:00",
     "raidrise": "2026-10-12T15:03:07.855713+00:00",
-    "roleplay": "2026-12-21T23:31:45.240309+00:00",
+    "roleplay": "2026-12-22T04:15:19.437905+00:00",
     "sete": "2026-10-12T15:04:15.222780+00:00",
-    "state": "2026-12-21T23:29:57.643542+00:00"
+    "state": "2026-12-22T04:13:32.605195+00:00"
   }
 }
